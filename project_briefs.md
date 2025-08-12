@@ -1,0 +1,10 @@
+**Project Briefs**
+
+
+1. **Marketing & Awareness:** Create an agent that generates a set of interview questions to deconstruct the 'Marketing & Awareness' stage for a boutique creative agency, with a specific focus on diagnosing informal channels like word-of-mouth and community participation, and probing the complete absence of performance metrics.
+2. **Sales & Conversion:** Create an agent that generates interview questions to map the 'Sales & Conversion' stage, distinguishing between the workflow for one-time projects and the process for securing ongoing client retainers.
+3. **Client Onboarding:** Create an agent that generates interview questions to document the 'Client Onboarding' phase, differentiating the process for new project-based clients from the onboarding for long-term retainer clients.
+4. **Service Delivery:** Create an agent that generates interview questions to detail the 'Service Delivery' phase, contrasting the workflow for fixed-scope projects with the ongoing management, reporting, and communication required for retainer-based services.
+5. **Billing & Invoicing:** Create an agent that generates interview questions to map the 'Billing & Invoicing' process, distinguishing between the model for project-based work (e.g., deposits, milestone payments) and the recurring model for monthly retainers.
+6. **Support & Relationship Management:** Create an agent that generates interview questions to define the 'Support & Relationship Management' process, focusing on formalizing the existing relationship-driven philosophy into specific, actionable steps for post-project follow-up, client feedback collection, and issue resolution.
+7. **Offboarding & Advocacy:** Create an agent that generates interview questions to map the 'Offboarding & Advocacy' phase, focusing on establishing a formal process for project wrap-up, standardizing the method for testimonial collection, and developing a structured approach to encourage client referrals.
