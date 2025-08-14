@@ -1,0 +1,57 @@
+entry_name: agency_billing_models
+type:
+  - Service Business Strategy
+  - Financial Management
+  - Pricing Strategy
+description: >
+  A set of foundational frameworks that dictate how a service-based business packages, presents, and captures the value of its services. They are strategic tools for managing revenue stability, client relationships, and cash flow, existing on a spectrum that evolves from compensating for inputs (time) to valuing outcomes (results).
+core_components:
+  - name: Hourly Rate (Time & Materials)
+    description: >
+      A model that compensates the provider for all time invested at a pre-agreed rate. It is designed to solve the problem of uncertainty and scope variability in projects where requirements are ambiguous or subject to frequent change.
+  - name: Project-Based Fee (Fixed Fee)
+    description: >
+      A model that charges a single, all-inclusive fee for a project with a clearly and comprehensively defined scope. It is designed to solve the problem of budgetary unpredictability for both the client and the provider.
+  - name: Retainer Agreement
+    description: >
+      A model where a client pays a recurring fee for ongoing work or access to services over a defined period. It is engineered to solve the dual problems of income instability for the provider and inconsistent access to services for the client.
+  - name: Value-Based & Performance-Based Pricing
+    description: >
+      Advanced models that link a provider's compensation directly to the tangible business outcomes and results they deliver. They are designed to solve the problem of misaligned incentives by ensuring the provider's success is inextricably tied to the client's achievements.
+mechanism_and_use:
+  - name: Hourly Rate
+    description: >
+      The rate is calculated based on annual salary, business overhead, non-billable time, taxes, and a desired profit margin. Execution requires meticulous and transparent time tracking, typically with software, and detailed invoices that break down hours by task. Variations include a single 'blended' rate for a team or 'tiered' rates based on individual seniority.
+  - name: Project-Based Fee
+    description: >
+      The fee is calculated by estimating the total hours required, multiplying by an internal hourly rate, and adding a contingency buffer (typically 15-20%). Success hinges on a comprehensive Statement of Work (SOW) that defines all deliverables and out-of-scope items. Milestone payments (e.g., 25-50% upfront) are used to manage cash flow.
+  - name: Retainer Agreement
+    description: >
+      Can be structured as time-based (a set number of hours), deliverable-based (a fixed set of outputs), or access-based (priority access to expertise). A detailed Service Level Agreement (SLA) is essential to define the scope. Regular, detailed performance reports that connect activities to business goals are required to demonstrate ongoing value.
+  - name: Value-Based Pricing
+    description: >
+      The process begins with a consultative "value conversation" to quantify the financial impact of a successful project. The fee is then calculated as a percentage of that agreed-upon value (e.g., 10-30%). This model is data-intensive, requiring sophisticated analytics and transparent reporting to track the specific KPIs that determine payment.
+connections_and_applications:
+  description: >
+    The models represent a philosophical evolution in the service economy, moving from compensating inputs (time) to valuing outcomes (results). An agency's ability to graduate to more profitable models is directly linked to its ability to build strategic trust with the client, shifting the conversation from "How long did this take?" to "What result did this achieve?"
+  related_entries:
+    - Information not found in source document.
+  practical_examples:
+    - name: Creative Agencies (Design/Branding)
+      details: >
+        Often use project-based fees for tangible, well-defined deliverables like a logo, branding package, or website, allowing them to price the value of the final product.
+    - name: Marketing & SEO Consultants
+      details: >
+        Commonly use monthly retainers to support long-term, cumulative efforts like building search rankings or managing social media communities, which require continuous activity.
+    - name: Software Developers & IT Support
+      details: >
+        Frequently use hourly rates for troubleshooting, maintenance, and projects with unclear scope, where work is highly variable and difficult to estimate upfront.
+    - name: Strategic Business Consultants
+      details: >
+        Are the best candidates for value-based pricing, as their work is directly tied to significant business outcomes like revenue growth or market entry strategy.
+simple_explanation: >
+  This is about the different ways people get paid for doing work. Imagine you're helping a neighbor with their yard.
+  - Hourly Rate: You get paid for every hour you work. If it takes longer, you earn more.
+  - Project-Based Fee: You agree on a single price, like $50, to do the whole yard. It doesn't matter if it takes you one hour or five; the price is the same.
+  - Retainer: The neighbor pays you a set amount, like $20, every single week to make sure the yard always looks good.
+  - Value-Based: The neighbor wants to win a $1,000 "Best Yard" prize. You agree that if your work helps them win, you get a share of that prize money. Your pay is tied to the result.
