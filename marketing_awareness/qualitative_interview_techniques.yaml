@@ -1,0 +1,83 @@
+entry_name: qualitative_interview_techniques
+type:
+  - "Research Method"
+  - "Data Collection Technique"
+description: >
+  A structured conversation designed to elicit rich, non-numerical information from participants. It is used to understand the "why" and "how" behind human behavior, addressing the contextual limitations of quantitative methods.
+
+core_components:
+  - name: "Unstructured Interview"
+    description: "A free-flowing conversation guided by broad topics, offering maximum flexibility and potential for unexpected discoveries."
+  - name: "Semi-Structured Interview"
+    description: "The most common format, using a guide of key questions but allowing flexibility to probe and explore emergent themes. Balances structure with depth."
+  - name: "Structured Interview"
+    description: "Uses a standardized set of questions asked in the same order to all participants, ensuring high consistency and data comparability."
+
+mechanism_and_use:
+  - name: "Research Lifecycle"
+    description: "A four-phase process for conducting qualitative interviews, from initial planning to final analysis."
+
+connections_and_applications:
+  description: "Qualitative interviews provide depth where quantitative surveys offer breadth. They capture self-reported realities ('what people say'), which contrasts with observational studies that capture actual behavior ('what people do'). The method's power is maximized through triangulation, integrating it with other research methods for a more complete understanding."
+  related_entries:
+    - "Quantitative Survey"
+    - "Observational Study"
+    - "Thematic Analysis"
+    - "Triangulation"
+  practical_examples:
+    - name: "User Experience (UX) Research"
+      details: "Used throughout the product development lifecycle to discover user needs, test concepts, and diagnose usability issues by understanding the 'why' behind user actions."
+    - name: "Ethnographic Research"
+      details: "Combined with participant observation to understand the meanings, beliefs, and motivations that underpin observed cultural behaviors and social norms."
+
+simple_explanation: >
+  Imagine a survey shows 70% of users dislike a new app feature. The survey tells you *what* they feel, but not *why*. A qualitative interview is like sitting down with a few of those users to hear the story behind their click, uncovering the specific frustrations, confusions, or unmet expectations that numbers alone cannot reveal.
+
+algorithms:
+  - name: "Qualitative Interview Lifecycle"
+    steps:
+      - "Phase 1: Strategic Planning & Design (Define objectives, recruit participants using purposive sampling, develop interview guide, and establish ethical protocols)."
+      - "Phase 2: The Art of Questioning (Craft open-ended, neutral questions; use probing follow-ups; sequence questions from broad to specific)."
+      - "Phase 3: Execution & Moderation (Establish rapport, practice active listening, and maintain neutrality to avoid bias)."
+      - "Phase 4: Post-Interview Synthesis & Analysis (Transcribe recordings, conduct thematic analysis by coding data, and group codes into overarching themes)."
+
+best_practices:
+  - practice: "Purpose-Driven Design"
+    rationale: "Ensures all research activities, from participant selection to question wording, are aligned with a clear, strategic objective."
+  - practice: "Rigorous Flexibility"
+    rationale: "Balances a prepared interview guide with the adaptability to explore unexpected but relevant topics that emerge during the conversation."
+  - practice: "Radical Empathy"
+    rationale: "Builds a psychologically safe space through active listening and genuine interest, which is essential for eliciting honest, in-depth responses."
+  - practice: "Relentless Reflexivity"
+    rationale: "Requires the researcher to continuously examine their own biases and assumptions to ensure the integrity and trustworthiness of the findings."
+  - practice: "Strategic Synthesis"
+    rationale: "Translates large amounts of raw narrative data into a coherent and actionable story that can drive decisions and innovation."
+
+common_pitfalls:
+  - pitfall: "Researcher and Participant Bias"
+    consequence: "Leads to skewed or invalid findings. Includes leading questions from the researcher and social desirability or recall bias from the participant."
+    prevention: "Maintain neutrality, use carefully worded questions, and triangulate findings with other data sources."
+  - pitfall: "Asking Leading or Closed-Ended Questions"
+    consequence: "Restricts participant responses and prevents the discovery of rich, unexpected insights."
+    prevention: "Phrase questions to be open-ended (e.g., 'Tell me about...') and neutral."
+  - pitfall: "Insufficient Probing"
+    consequence: "Results in surface-level data that fails to uncover underlying motivations or context."
+    prevention: "Use follow-up questions like 'Can you give me an example?' or 'Tell me more about that' to encourage depth."
+
+risk_factors:
+  - risk: "Psychological Distress to Participants"
+    impact: "Discussing sensitive topics can cause emotional or psychological harm if not handled with care."
+    mitigation: "Implement robust ethical protocols, including a comprehensive informed consent process, guaranteed confidentiality, and the right to withdraw at any time."
+  - risk: "Emotional Toll on Researchers"
+    impact: "Repeated exposure to sensitive or traumatic stories can lead to vicarious trauma, emotional exhaustion, and burnout."
+    mitigation: "Ensure institutional support, safety protocols for fieldwork, and access to supervision or counseling services."
+  - risk: "Misinterpretation of Findings"
+    impact: "Stakeholders accustomed to quantitative data may misinterpret or devalue qualitative findings, leading to poor strategic decisions."
+    mitigation: "Clearly communicate the research's exploratory nature and its focus on contextual depth rather than statistical generalizability."
+
+_meta:
+  domain_detected: "Process/Operational"
+  secondary_domains:
+    - "Technical/Engineering"
+  synthesis_confidence: "high"
+  new_patterns_observed: "None"
