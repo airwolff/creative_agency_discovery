@@ -29,7 +29,7 @@ The repository is organized according to the `prompt-architect` workflow:
 * **Phase 1 (Distillation):** Complete.
 * **Phase 2 (Planning):** Complete. The `project_briefs.md` and `customer_discovery_plan.md` are finalized.
 * **Phase 3 (Research):** Complete. All 28 research documents have been generated.
-* **Phase 4 (Synthesis):** In Progress. The process of converting unstructured `.md` research files into structured `.yaml` knowledge files is underway.
+* **Phase 4 (Synthesis):** Complete. Using V2 synthesis instructions refactored V1 output and finished the rest.
 
 ## Next Steps
 
